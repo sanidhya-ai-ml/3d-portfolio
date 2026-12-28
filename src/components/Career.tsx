@@ -28,7 +28,7 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>ML Engineer Intern</h4>
+                <h4>Machine Learning Engineer</h4>
                 <h5>MoreYeahs IT</h5>
               </div>
               <h3>2025–26</h3>
@@ -43,16 +43,16 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>AI/ML Intern</h4>
+                <h4>Data Science Intern</h4>
                 <h5>ICAR – Indian Council of Agricultural Research</h5>
               </div>
               <h3>2025</h3>
             </div>
             <p>
-              ML workflows for agricultural datasets — data preprocessing, feature
-              engineering, and model training with Scikit-learn. Conducted EDA to
-              surface meaningful patterns and built predictive models supporting
-              agricultural research decision-making.
+              Built XGBoost and ResNet-50 models to predict soybean disease
+              outbreaks from weather and location data. Evaluated models with
+              cross-validation and SHAP, and ran exploratory analysis and ML
+              experiments in Python.
             </p>
           </div>
           <div className="career-info-box">
