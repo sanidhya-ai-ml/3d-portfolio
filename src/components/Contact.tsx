@@ -28,7 +28,7 @@ const Contact = () => {
               </a>
             </p>
             <h4>Education</h4>
-            <p>M.Tech in Data Science, DAVV University — Expected Apr 2026</p>
+            <p>M.Tech in Data Science, DAVV University — May 2026</p>
             <p>B.Tech in Information Technology, Medi-Caps University — Jun 2023</p>
           </div>
           <div className="contact-box">

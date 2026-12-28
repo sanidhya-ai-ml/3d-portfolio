@@ -46,7 +46,7 @@ const TechStack = () => {
           My Tech <span>Stack</span>
         </h2>
         <p className="techstack-sub">
-          2+ years shipping production AI systems across GenAI, MLOps, computer vision, and NLP.
+          3+ years shipping production AI systems across GenAI, MLOps, computer vision, and NLP.
         </p>
 
         <div className="techstack-grid">

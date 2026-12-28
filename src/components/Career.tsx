@@ -16,6 +16,19 @@ const Career = () => {
             <div className="career-info-in">
               <div className="career-role">
                 <h4>AI/ML Engineer</h4>
+                <h5>BestPeers</h5>
+              </div>
+              <h3>2026–Now</h3>
+            </div>
+            <p>
+              Building the backend of a RAG system on Milvus with hybrid search,
+              and LLM agents with LangGraph and LangChain.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>ML Engineer Intern</h4>
                 <h5>MoreYeahs IT</h5>
               </div>
               <h3>2025–26</h3>
