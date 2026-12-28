@@ -73,7 +73,7 @@ const projects = [
     title: "MLOps Log Intelligence — Dish/Sling TV",
     category: "MLOps · Anomaly Detection",
     description:
-      "Architected an end-to-end MLOps pipeline ingesting logs from 50+ servers. Built an Isolation Forest model with time-series feature engineering to predict machine failures before they occur. All experiments tracked in MLflow with automated alerting dashboards.",
+      "Architected an end-to-end MLOps pipeline ingesting logs from 10 critical machines. Built an Isolation Forest model with time-series feature engineering to predict machine failures before they occur. All experiments tracked in MLflow with automated alerting dashboards.",
     tools: "Python · Dataiku · AWS S3 · Apache Beam · Scikit-learn · GCP · Docker · MLflow",
     image: "/images/placeholder.webp",
     link: "",
